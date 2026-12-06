@@ -47,5 +47,5 @@ jobs:
             exit 0
           fi
 
-          git merge upstream/main --no-edit
+          git merge -X ours upstream/main --no-edit
           git push origin main
