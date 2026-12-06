@@ -2,9 +2,9 @@ name: Sync with Upstream
 
 on:
   schedule:
-    # Runs every 6 hours
-    - cron: '0 */6 * * *'
-  workflow_dispatch: # Lets you trigger a sync manually
+    # Checks every 3 hours
+    - cron: '0 */3 * * *'
+  workflow_dispatch: # Lets you trigger a check manually
 
 permissions:
   contents: write
@@ -13,12 +13,27 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
+      - name: Check for new changes in upstream
+        id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          AHEAD=$(gh api repos/levi-45/levi45upload/compare/main...OwnerPlugins:main --jq '.ahead_by' 2>/dev/null || echo "1")
+          echo "New commits in upstream: $AHEAD"
+          if [ "$AHEAD" = "0" ]; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout repository
+        if: steps.check.outputs.has_changes == 'true'
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Sync from upstream
+        if: steps.check.outputs.has_changes == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -27,5 +42,10 @@ jobs:
           git fetch upstream
 
           git checkout main
+          if git merge-base --is-ancestor upstream/main HEAD; then
+            echo "Already up to date."
+            exit 0
+          fi
+
           git merge upstream/main --no-edit
           git push origin main
