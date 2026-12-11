@@ -315,8 +315,8 @@
         <plugin name="Remove Epg">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-removeepg_2016_06_17_all.ipk"</url>
         </plugin>
-        <plugin name="Simple Iptv Epg v.1.3 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-simpleiptvepg_1.3_all.ipk"</url>
+        <plugin name="Simple Iptv Epg v.4.0.0-r1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-simpleiptvepg_4.0.0-r1_all.ipk"</url>
         </plugin>
         <plugin name="TMDB2 v.2.2.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tmdb2_2.2.1_all.ipk"</url>
@@ -459,8 +459,8 @@
         <plugin name="E2iStream 20191129_r01 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2istream_20191129_r01_all.ipk"</url>
         </plugin>
-        <plugin name="E2m3u2bouquet v.2.0.12 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2m3u2bouquet_2.0.12_all.ipk"</url>
+        <plugin name="E2m3u2bouquet v.3.0.4 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2m3u2bouquet_3.0.4_all.ipk"</url>
         </plugin>
         <plugin name="E2Tvplayer v.1.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2tvplayer_1.1.0_all.ipk"</url>
@@ -1247,8 +1247,8 @@
         <plugin name="E2iplayer v.h1+git3988+7977fec-r4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-e2iplayer_h1+git3988+7977fec-r4_all.deb"</url>
         </plugin>
-        <plugin name="E2m3u2bouquet v.2.0.12 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-e2m3u2bouquet_2.0.12_all.deb"</url>
+        <plugin name="E2m3u2bouquet v.3.0.4 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-e2m3u2bouquet_3.0.4_all.deb"</url>
         </plugin>
         <plugin name="EmulatorManager v.3.9 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-emulatormanager_v3.9_all.deb"</url>
@@ -1561,14 +1561,8 @@
         <plugin name="Telekomsport v.2.0+git93+b0dca2f-r0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-telekomsport_2.0+git93+b0dca2f-r0.deb"</url>
         </plugin>
-        <plugin name="The Weather v.5.23 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_5.23_all.deb"</url>
-        </plugin>
         <plugin name="The Weather v.3.2 mod. Caught all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_3.2_all.deb"</url>
-        </plugin>
-        <plugin name="The Weather v.5.8 Mod. by iet5 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweatheriet5_5.8_all.deb"</url>
         </plugin>
         <plugin name="Oaweatheriet-1.4B_all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-oaweatheriet5_1.4B_all.deb"</url>
@@ -1582,8 +1576,8 @@
         <plugin name="Tivimatee2 v.1.0.37 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tivimatee2_1.0.37_all.deb"</url>
         </plugin>
-        <plugin name="Tivi Sport v.1.0.8 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.8_all.deb"</url>
+        <plugin name="Tivi Sport v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.9_all.deb"</url>
         </plugin>
         <plugin name="TMBD v.8.6-r5-by-Dima73-Mod-RAED">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TMBD_8.6-r5-by-Dima73-Mod-RAED_DreamOS.deb"</url>
@@ -1857,8 +1851,8 @@
         <plugin name="Picon Picons Updater 0.3.7.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/enigma2-plugin-extensions-piconsupdater_0.3.7.5_all.ipk"</url>
         </plugin>
-        <plugin name="Picon Remover v.0.1-r1-20240806 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/enigma2-plugin-extensions-piconremover_0.1-r1-20240806_all.ipk"</url>
+        <plugin name="Picon Remover v.0.1-r4-20261209 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/enigma2-plugin-extensions-piconremover_0.1-r4-20261209_all.ipk"</url>
         </plugin>
         <plugin name="Picon Rename to snp 0.1 r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/enigma2-plugin-extensions-renamepicons_2024_08_04_all.ipk"</url>
@@ -2227,18 +2221,6 @@
         <plugin name="Oscam Icam emu pcsc levi45 12034-803 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12034-803_all.ipk"</url>
         </plugin>
-        <plugin name="Oscam Icam py3.21_11788-emu-r801 ipk">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py3.21_11788-801_all.ipk"</url>
-        </plugin>
-        <plugin name="Oscam Icam py3.10_11788-emu-r801 ipk">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py3.10_11788-801_all.ipk"</url>
-        </plugin>
-        <plugin name="Oscam Icam py3.9_11788-emu-r801 ipk">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py3.9_11788-801_all.ipk"</url>
-        </plugin>
-        <plugin name="Oscam Icam py2_11788-emu-r801 ipk">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py2_11788-801_all.ipk"</url>
-        </plugin>
         <plugin name="Oscam IcamEmu v.10.0.Update-no-Kitte888 all ipk">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscamicamall_V.10.0.Update-no-Kitte888_all.ipk"</url>
         </plugin>
@@ -2308,18 +2290,6 @@
         <plugin name="Oscam Icam emu pcsc levi45 12034-803 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12034-803_all.deb"</url>
         </plugin>
-        <plugin name="Oscam Icam 11787-py3.21_emu-r801 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py3.21_11787-801_all.deb"</url>
-        </plugin>
-        <plugin name="Oscam Icam 11787-py3.10_emu-r801 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py3.10_11787-801_all.deb"</url>
-        </plugin>
-        <plugin name="Oscam Icam 11787-py3.9_emu-r801 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py3.9_11787-801_all.deb"</url>
-        </plugin>
-        <plugin name="Oscam Icam 11787-py2_emu-r801 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/tvManager/icam/enigma2-plugin-softcams-oscam-icam-emu-py2_11787-801_all.deb"</url>
-        </plugin>
         <plugin name="Oscam 11719 Osdreambox all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-osdreambox_11.719.deb"</url>
         </plugin>
@@ -2384,7 +2354,7 @@
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/InfoCam/enigma2-plugin-extensions-cccaminfo_svn-3385-r0_all.ipk"</url>
         </plugin>
         <plugin name="DOscam Status 1.0 by Lululla Modded all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/plugin%20emulator/InfoCam/enigma2-plugin-systemplugins-doscamstatus_1.0_all.ipk"</url>
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/plugin_emulator/InfoCam/enigma2-plugin-systemplugins-doscamstatus_1.0_all.ipk"</url>
         </plugin>
         <plugin name="Gcam Status 1.0 by Lululla Modded all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/InfoCam/enigma2-plugin-systemplugins-gcamstatus_1.0_all.ipk"</url>
@@ -2482,8 +2452,8 @@
         <plugin name="Telekomsport 2.0+git93+b0dca2f-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-telekomsport_2.0+git93+b0dca2f-r0.ipk"</url>
         </plugin>
-        <plugin name="TiviSport v.1.0.8-r0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.8_all.ipk"</url>
+        <plugin name="TiviSport v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.9_all.ipk"</url>
         </plugin>
         
         <plugin name="Wazzup fnc 1.5 r0 mips32el">
@@ -2877,6 +2847,9 @@
         <plugin name="Satscanlcn v.1.0+git46+fd233cb-r0_mips32el">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-systemplugins-satscanlcn_1.0+git46+fd233cb-r0_mips32el.ipk"</url>
         </plugin>
+        <plugin name="Satpulse Pro v.1.0.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-satpulse-pro_1.0.0_all.ipk"</url>
+        </plugin>
         <plugin name="ScreenGrabber mod by Lululla v.3.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-screengrabber_3.2_all.ipk"</url>
         </plugin>
@@ -3095,18 +3068,6 @@
         </plugin>
         <plugin name="Weather Msn v.1.4 r1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weather_msn_1.4-r1_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather Msn v.1.3 r3 py2 py3 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weather-msn_1.3-r3_PY2_3_mod_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather Msn v.0.8 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weather_msn_0.8-r1_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather Msn v.0.5 r1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weather_msn_0.5-r1_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather MSN OpenPLi4 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weather.plugin_WeatherMSN.OpenPLi4_all.ipk"</url>
         </plugin>
         <plugin name="Weather Msn pl all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weatherplugin_Pl_img_all.ipk"</url>
