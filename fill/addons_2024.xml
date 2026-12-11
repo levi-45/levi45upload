@@ -859,8 +859,11 @@
         <plugin name="HasBahCa v.2.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-hasbahca_2.3_all.ipk"</url>
         </plugin>
-        <plugin name="HeadE2 v.0.1.2 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-heade2_0.1.2_all.ipk"</url>
+        <plugin name="HeadE2 v.0.1.3 for OPENATV all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-heade2_0.1.3_all.ipk"</url>
+        </plugin>
+        <plugin name="HeadE2 v.0.1.3 for OPENPLI all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-heade2_0.1.3_PLI_all.ipk"</url>
         </plugin>
         <plugin name="Lotto Statistiche v.1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-lottostatistiche_1.2_all.ipk"</url>
@@ -901,8 +904,8 @@
         <plugin name="RadioM v.1.6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radiom_1.6_all.ipk"</url>
         </plugin>
-        <plugin name="RaiPlay v.1.9 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_1.9_all.ipk"</url>
+        <plugin name="RaiPlay v.2.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.0_all.ipk"</url>
         </plugin>
         <plugin name="RSILive v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.0_all.ipk"</url>
@@ -1055,8 +1058,8 @@
         <plugin name="RadioM v.1.6">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radiom_1.6_all.deb"</url>
         </plugin>
-        <plugin name="RaiPlay v.1.9">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_1.9_all.deb"</url>
+        <plugin name="RaiPlay v.2.0">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.0_all.deb"</url>
         </plugin>
         <plugin name="RSILive v.1.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.0_all.deb"</url>
@@ -1655,8 +1658,8 @@
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-youtube-plus-minitv_py2-v2-git1133-5722cc7-r0.0_all.ipk"</url>
         </plugin>
 
-        <plugin name="YouTube Warder Evolution v.1.0.7 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-youtube-warder-evolution_1.0.7_all.ipk"</url>
+        <plugin name="YouTube Warder Evolution v.1.0.23 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-youtube-warder-evolution_1.0.23_all.ipk"</url>
         </plugin>
         <plugin name="YouTube py3+git1295+963d994-r0.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-youtube_py3+git1295+963d994-r0.0.ipk"</url>
@@ -2158,8 +2161,8 @@
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-radioteca_2.4_all.ipk"</url>
         </plugin>
 
-        <plugin name="Radio Warder Evolution v0.2.4 by fifetto all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-radio-warder-evolution_0.2.4_all.ipk"</url>
+        <plugin name="Radio Warder Evolution v0.2.19 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-radio-warder-evolution_0.2.19_all.ipk"</url>
         </plugin>
         <plugin name="Ipaudiopro_1.4_aarch64 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-ipaudiopro_1.4_aarch64.ipk"</url>
@@ -2218,8 +2221,8 @@
         <plugin name="Oscam 11986-emu-r802 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam_11986-emu-r802_all.ipk"</url>
         </plugin>
-        <plugin name="Oscam Icam emu pcsc levi45 12034-803 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12034-803_all.ipk"</url>
+        <plugin name="Oscam Icam emu pcsc levi45 12073-803 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.ipk"</url>
         </plugin>
         <plugin name="Oscam IcamEmu v.10.0.Update-no-Kitte888 all ipk">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscamicamall_V.10.0.Update-no-Kitte888_all.ipk"</url>
@@ -2287,8 +2290,8 @@
         <plugin name="CCcam 2.3.2 emu r4 arm-mips DEB">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-softcams-cccam-all-images_239-r4-RAED_OE2.5_all.deb"</url>
         </plugin>
-        <plugin name="Oscam Icam emu pcsc levi45 12034-803 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12034-803_all.deb"</url>
+        <plugin name="Oscam Icam emu pcsc levi45 12073-803 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.deb"</url>
         </plugin>
         <plugin name="Oscam 11719 Osdreambox all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-osdreambox_11.719.deb"</url>
@@ -2712,8 +2715,8 @@
         <plugin name="Glass Utility 12.12">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-glasssysutil_12.12_all.ipk"</url>
         </plugin>
-        <plugin name="Gsu v.0.41.9 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-gsu_0.41.9_all.ipk"</url>
+        <plugin name="Gsu v.0.41.43 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-gsu_0.41.43_all.ipk"</url>
         </plugin>
         <plugin name="Gsu v.13.41-r4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-gsu_13.41-r4_all.ipk"</url>
@@ -3813,8 +3816,8 @@
         <plugin name="FHD Dreamosat Xaurora v.1.5.7 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-dreamosatxaurora_1.5.7_all.ipk"</url>
         </plugin>
-        <plugin name="FHD GLASS v.1.0.93 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-fullhdglass_1.0.93_all.ipk"</url>
+        <plugin name="FHD GLASS v.1.0.138 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-fullhdglass_1.0.138_all.ipk"</url>
         </plugin>
 
         <plugin name="FHD Fury v.7.0 all">
