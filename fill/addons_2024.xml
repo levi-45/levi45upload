@@ -814,6 +814,9 @@
         <plugin name="Apsat TV v.1.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apsattv_1.5_all.ipk"</url>
         </plugin>
+        <plugin name="AstroSky v.1.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-astrosky_1.1_all.ipk"</url>
+        </plugin>
         <plugin name="Bouquet Updaterv.3.2.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-bouquetupdater_3.2.3_dev_all.ipk"</url>
         </plugin>
@@ -955,8 +958,8 @@
         <plugin name="Uninstaller v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-uninstaller_1.0_all.ipk"</url>
         </plugin>
-        <plugin name="Vavoo Stream online v.1.94 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.94_all.ipk"</url>
+        <plugin name="Vavoo Stream online v.1.95 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.95_all.ipk"</url>
         </plugin>
         <plugin name="WiFi Manager v.1.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.5_all.ipk"</url>
@@ -1085,8 +1088,8 @@
         <plugin name="Uninstaller v.1.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-uninstaller_1.0_all.deb"</url>
         </plugin>
-        <plugin name="Vavoo v.1.94">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.94_all.deb"</url>
+        <plugin name="Vavoo v.1.95">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.95_all.deb"</url>
         </plugin>
         <plugin name="WiFi Manager v.1.5">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.5_all.deb"</url>
