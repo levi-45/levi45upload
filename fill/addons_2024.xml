@@ -417,8 +417,8 @@
     </plugins>
     <!-- GAMES -->
     <plugins cont="Games Tools ">
-        <plugin name="E2games v.0.8.000 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.8.000_all.ipk"</url>
+        <plugin name="E2games v.0.9.000 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.9.000_all.ipk"</url>
         </plugin>
         <plugin name="Schiffe v.7.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-schiffe_7.1.1_all.ipk"</url>
@@ -992,8 +992,8 @@
         <plugin name="WiFi Manager v.1.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.5_all.ipk"</url>
         </plugin>
-        <plugin name="World Cam v.8.1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.1_all.ipk"</url>
+        <plugin name="World Cam v.8.2 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.2_all.ipk"</url>
         </plugin>
         <plugin name="Xc Diamond v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.1_all.ipk"</url>
@@ -1122,8 +1122,8 @@
         <plugin name="WiFi Manager v.1.5">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.5_all.deb"</url>
         </plugin>
-        <plugin name="World Cam v.8.1">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.1_all.deb"</url>
+        <plugin name="World Cam v.8.2">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.2_all.deb"</url>
         </plugin>
         <plugin name="XC Diamond v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.1_all.deb"</url>
@@ -2262,8 +2262,8 @@
         <plugin name="Oscam 11986-emu-r802 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam_11986-emu-r802_all.ipk"</url>
         </plugin>
-        <plugin name="Oscam Icam emu pcsc levi45 12081-803 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12081-803_all.ipk"</url>
+        <plugin name="Oscam Icam emu pcsc levi45 12086-803 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12086-803_all.ipk"</url>
         </plugin>
         <plugin name="Oscam IcamEmu v.10.0.Update-no-Kitte888 all ipk">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscamicamall_V.10.0.Update-no-Kitte888_all.ipk"</url>
@@ -2331,8 +2331,8 @@
         <plugin name="CCcam 2.3.2 emu r4 arm-mips DEB">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-softcams-cccam-all-images_239-r4-RAED_OE2.5_all.deb"</url>
         </plugin>
-        <plugin name="Oscam Icam emu pcsc levi45 12081-803 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12081-803_all.deb"</url>
+        <plugin name="Oscam Icam emu pcsc levi45 12086-803 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12086-803_all.deb"</url>
         </plugin>
         <plugin name="Oscam 11719 Osdreambox all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-osdreambox_11.719.deb"</url>
@@ -2834,6 +2834,9 @@
         <plugin name="NoIp auto login v.0.3">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-noipautologin_0.3-r0_all.ipk"</url>
         </plugin>
+        <plugin name="Nextwebif v.0.8.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-nextwebif_0.8.0_all.ipk"</url>
+        </plugin>        
         <plugin name="Openwebif 2.2.0-git20240526-r2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-openwebif_2.2.0-git20240526-r2_all.ipk"</url>
         </plugin>
