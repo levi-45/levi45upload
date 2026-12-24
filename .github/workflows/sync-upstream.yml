@@ -28,9 +28,10 @@ jobs:
 
       - name: Checkout repository
         if: steps.check.outputs.has_changes == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          token: ${{ secrets.SYNC_PAT || github.token }}
 
       - name: Sync from upstream
         if: steps.check.outputs.has_changes == 'true'
@@ -48,4 +49,10 @@ jobs:
           fi
 
           git merge -X ours upstream/main --no-edit
-          git push origin main
+          if ! git push origin main 2>/tmp/push_err.log; then
+            cat /tmp/push_err.log
+            if grep -qi "workflow" /tmp/push_err.log; then
+              echo "::error::Upstream modified .github/workflows/* and GITHUB_TOKEN cannot push workflow changes. Click 'Sync fork' on GitHub or add a SYNC_PAT secret with workflow scope."
+            fi
+            exit 1
+          fi
