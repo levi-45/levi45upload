@@ -417,8 +417,8 @@
     </plugins>
     <!-- GAMES -->
     <plugins cont="Games Tools ">
-        <plugin name="E2games v.0.9.000 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.9.000_all.ipk"</url>
+        <plugin name="E2games v.0.9.001 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.9.001_all.ipk"</url>
         </plugin>
         <plugin name="Schiffe v.7.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-schiffe_7.1.1_all.ipk"</url>
@@ -916,6 +916,9 @@
         </plugin>
         <plugin name="Horoscope Gloabal Int v.1.2">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-horoscope_1.2_all.ipk"</url>
+        </plugin>
+        <plugin name="OpenVpnManager v.1.1">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_1.1_all.ipk"</url>
         </plugin>
         <plugin name="Oroscopo Italia v.1.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-oroscopo_1.0_all.ipk"</url>
@@ -1616,8 +1619,8 @@
         <plugin name="Tivi Epg v.1.0.20 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tiviepg_1.0.20_all.deb"</url>
         </plugin>
-        <plugin name="Tivi Sport v.1.0.9 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.9_all.deb"</url>
+        <plugin name="Tivi Sport v.1.0.24 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.24_all.deb"</url>
         </plugin>
         <plugin name="TMBD v.8.6-r5-by-Dima73-Mod-RAED">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TMBD_8.6-r5-by-Dima73-Mod-RAED_DreamOS.deb"</url>
@@ -2496,8 +2499,8 @@
         <plugin name="Telekomsport 2.0+git93+b0dca2f-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-telekomsport_2.0+git93+b0dca2f-r0.ipk"</url>
         </plugin>
-        <plugin name="TiviSport v.1.0.9 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.9_all.ipk"</url>
+        <plugin name="TiviSport v.1.0.24 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.24_all.ipk"</url>
         </plugin>
         
         <plugin name="Wazzup fnc 1.5 r0 mips32el">
@@ -3017,6 +3020,12 @@
         <plugin name="Nord vpn connector v.0.6-r1 mod Lululla by raed py3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-nordvpnconnector_0.6-r1-by-raed-mod-lululla_all.ipk"</url>
         </plugin>
+        <plugin name="OpenVpnManager v.1.1">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_1.1_all.ipk"</url>
+        </plugin>
+        <plugin name="OpenVpn Setup Nord v.0.6 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-openvpnsetupnord_0.6_all.ipk"</url>
+        </plugin>
         <plugin name="Perfect Privacy 1.4.4 PY2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-perfectprivacy_1.4.4_all.ipk"</url>
         </plugin>
@@ -3038,18 +3047,25 @@
         <plugin name="Vpn Manager 1.1.7 PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-vpnmanager_1.1.7-py3_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn h82h v.14.8 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-h82h_14.8_all.ipk"</url>
+        <plugin name="Wireguard-tnap v.4.0+git0+3c1c57226e-r0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-tnap_4.0+git0+3c1c57226e-r0_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn 13.5 aarch64 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-aarch64_13.5_all.ipk"</url>
+        <plugin name="Wireguard Vpn v.16.3 mips all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-mips_16.3_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn 14.8 mips all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-mips_14.8_all.ipk"</url>
+        <plugin name="Wireguard Vpn v.16.3 aarch64 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-aarch64_16.3_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn v.14.8 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn_14.8_all.ipk"</url>
+        <plugin name="Wireguard Vpn v.16.3 h82h all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-h82h_16.3_all.ipk"</url>
         </plugin>
+        <plugin name="Wireguard Vpn v.16.3 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn_16.3_all.ipk"</url>
+        </plugin>
+        <plugin name="Wireguard Vpn v.15.4 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn_15.4_all.ipk"</url>
+        </plugin>
+
     </plugins>
     <!-- WEATHER TOOLS -->
     <plugins cont="WeatherTools ">
@@ -3065,6 +3081,9 @@
         <plugin name="Infobar Weather 0.6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-infobarweather_all.ipk"</url>
         </plugin>
+        <plugin name="Meteo Foreca v.2.3 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-meteoforeca_2.3_all.ipk"</url>
+        </plugin>
         <plugin name="Netatmo v.1.7.3 20230530-r345 py3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-netatmo_1.7.3-20230530-r345_py3branch_all.ipk"</url>
         </plugin>
@@ -3073,6 +3092,9 @@
         </plugin>
         <plugin name="OaWeather-iet v.1.4B all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-oaweatheriet5_1.4B_all.ipk"</url>
+        </plugin>
+        <plugin name="OQWeather v.1.2.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-qweather_1.2.0_all.ipk"</url>
         </plugin>
         <plugin name="Speedy The Weather v.1.2.9 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-speedytheweather_1.2.9_all.ipk"</url>
