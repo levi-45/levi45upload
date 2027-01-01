@@ -927,8 +927,8 @@
         <plugin name="Horoscope Gloabal Int v.1.6">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-horoscope_1.6_all.ipk"</url>
         </plugin>
-        <plugin name="OpenVpnManager v.2.7">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_2.7_all.ipk"</url>
+        <plugin name="OpenVpnManager v.2.8">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_2.8_all.ipk"</url>
         </plugin>
         <plugin name="Oroscopo Italia v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-oroscopo_1.1_all.ipk"</url>
@@ -951,8 +951,8 @@
         <plugin name="RadioM v.1.7">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radiom_1.7_all.ipk"</url>
         </plugin>
-        <plugin name="RaiPlay v.2.4">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.4_all.ipk"</url>
+        <plugin name="RaiPlay v.2.5">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.5_all.ipk"</url>
         </plugin>
         <plugin name="RSILive v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.8_all.ipk"</url>
@@ -1108,8 +1108,8 @@
         <plugin name="RadioM v.1.7">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radiom_1.7_all.deb"</url>
         </plugin>
-        <plugin name="RaiPlay v.2.4">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.4_all.deb"</url>
+        <plugin name="RaiPlay v.2.5">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.5_all.deb"</url>
         </plugin>
         <plugin name="RSILive v.1.8">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.8_all.deb"</url>
@@ -1249,8 +1249,11 @@
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-ChannelLingo_1.1_all.deb"</url>
         </plugin>
 
-        <plugin name="Channel Selection Plus v.0.1.1-r4">
+        <plugin name="CineView Picons Manager v.1.2.0-r1_all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-channelselectionplus_0.1.1-r8_all.deb"</url>
+        </plugin>
+        <plugin name="Ciplushelper v.5.4-r0">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/CineView_Picons_Manager_1.2.0-r1_all.deb"</url>
         </plugin>
         <plugin name="Ciplushelper v.5.4-r0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-systemplugins-ciplushelper_5.4-r0_all.deb"</url>
@@ -1705,6 +1708,10 @@
     </plugins>
     <!-- MEDIAPORTAL - YOUTUBE -->
     <plugins cont="Mediaplayer-Youtube ">
+    
+        <plugin name="EMC mod. v.5.2.1">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-emcmod_5.2.1_all.ipk"</url>
+        </plugin>    
         <plugin name="Mediaportal Update v.1.82">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-mpupdate_1.82_all.ipk"</url>
         </plugin>
@@ -1906,8 +1913,8 @@
         <plugin name="Picon Buddy v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/enigma2-plugin-extensions-picon-buddy_1.1_all.ipk"</url>
         </plugin>
-        <plugin name="CineView Picons Manager v.1.0.0">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/CineView_Picons_Manager_1.0.0_all.ipk"</url>
+        <plugin name="CineView Picons Manager v.1.2.0-r1">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/CineView_Picons_Manager_1.2.0-r1_all.ipk"</url>
         </plugin>
         <plugin name="Missing Picons 2024_12_20">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_picon/enigma2-plugin-extensions-missingpicons_2024_12_20_all.ipk"</url>
@@ -2749,8 +2756,8 @@
         <plugin name="Cronmanager v.2.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-cronmanager_2.3_all.ipk"</url>
         </plugin>
-        <plugin name="Crontimer v.1.6.5 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-crontimer_1.6.5_all.ipk"</url>
+        <plugin name="Crontimer v.1.6.8 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-crontimer_1.6.8_all.ipk"</url>
         </plugin>
         <plugin name="Curl 7.40.0 r0 mips32el">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/curl_7.40.0-r0_mips32el-nf.ipk"</url>
@@ -2768,8 +2775,8 @@
         <plugin name="Dmxcsa v1.2">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dmxcsa_2.2_all.ipk"</url>
         </plugin>
-        <plugin name="Dmxcsa Monitor v.1.2.0-r0">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dmxcsamonitor_1.2.0-r0_all.ipk"</url>
+        <plugin name="Dmxcsa Monitor v.1.3.0-r0">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dmxcsamonitor_1.3.0-r0_all.ipk"</url>
         </plugin>
         <plugin name="Dream Explorer mod. Lululla 7.7">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dreamexplorer_7.7_all.ipk"</url>
@@ -2981,6 +2988,10 @@
         <plugin name="Show Clock v.09 mod lululla">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-showclock_0.9_all.ipk"</url>
         </plugin>
+        <plugin name="Simply Translate v.1.1.2">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-simplytranslate_1.1.2_all.ipk"</url>
+        </plugin>
+
         <plugin name="Skipintro v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-skipintro_1.1_all.ipk"</url>
         </plugin>
@@ -3080,11 +3091,14 @@
     </plugins>
     <!-- VPN -->
     <plugins cont="Vpn Tools ">
-        <plugin name="Nord vpn connector v.0.7-r1 mod Lululla by raed py3">
+        <plugin name="Nord vpn connector v.0.7-r1 mod Lululla by raed">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-nordvpnconnector_0.7-r1-by-raed-mod-lululla_all.ipk"</url>
         </plugin>
-        <plugin name="OpenVpnManager v.2.7">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_2.7_all.ipk"</url>
+        <plugin name="Nordvpn-nordlynx v.1.0.0">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-nordvpn-nordlynx_1.0.0_all.ipk"</url>
+        </plugin>
+        <plugin name="OpenVpnManager v.2.8">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_2.8_all.ipk"</url>
         </plugin>
         <plugin name="OpenVpn Setup Nord v.0.6">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-openvpnsetupnord_0.6_all.ipk"</url>
@@ -3195,11 +3209,8 @@
         <plugin name="Weather Plugin v.2.4 Lululla Fixed">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weatherplugin_2.4_all.ipk"</url>
         </plugin>
-        <plugin name="Weather b1.3 py_3.9.9">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-weather_b1.3_py_3.9.9_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather b1.1">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-weather_b1.1_all.ipk"</url>
+        <plugin name="Weather Pro v.2.0">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weatherpro_2.0_all.ipk"</url>
         </plugin>
         <plugin name="Weather 3.99 r0 mips32el">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weatherplugin_3.999+git4966+c9ff6c4-r0_mips32el.ipk"</url>
@@ -3216,17 +3227,11 @@
         <plugin name="Weather Etweer 4.4.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-hetweer_4.4.0_all.ipk"</url>
         </plugin>
-        <plugin name="Weather C1.1">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-weather_c1.1_all.ipk"</url>
-        </plugin>
         <plugin name="Weather Forecast 1.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weather-forecast_1.0_mipsel.ipk"</url>
         </plugin>
-        <plugin name="Weather Yahoo 1280-1920">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-yahoo.weather_1280-1920_OE20_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather Yweather 0.7 r1">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-yweather-0.7-r1.ipk"</url>
+        <plugin name="Weather Yahoo v.2.0 ATV Git">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-yahooweather_2.0-r0_all.ipk"</url>
         </plugin>
     </plugins>
     <!-- WEBCAM -->
